@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 0
+names: []
+
+roboflow:
+  workspace: harshs-workspace-17jwh
+  project: harshs-workspace-17jwh
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/harshs-workspace-17jwh/harshs-workspace-17jwh/dataset
